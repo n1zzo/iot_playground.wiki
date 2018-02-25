@@ -5,5 +5,5 @@ This wiki will explain some details about the MicroPython platform used on ESP32
 Below are the main topics:
 - [MicroPython Installation]()
 - [Host Machine Setup]()
-- [Code Examples]()
+- [Code Examples](https://github.com/n1zzo/iot_playground/wiki/Code-Examples)
 
