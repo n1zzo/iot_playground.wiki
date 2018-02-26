@@ -71,7 +71,7 @@ import machine
 pin = machine.Pin(19, machine.Pin.OUT) 
 pwm = machine.PWM(pin)
 pwm.freq(500)
-pwm.duty(int((1023*/100)*70))
+pwm.duty(int((1023/100)*70))
 ```
 
 ## Sleep
