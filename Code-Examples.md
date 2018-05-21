@@ -49,7 +49,7 @@ This code reads the input on pin 24:
 ```          
 import machine                        
                                                                        
-pin = machine.Pin(24, machine.Pin.IN)                             
+pin = machine.Pin(35, machine.Pin.IN)                             
 pin.value()                                       
 ```
 
